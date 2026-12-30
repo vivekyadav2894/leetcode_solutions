@@ -60,6 +60,7 @@
 | [0844-backspace-string-compare](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [3894-traffic-signal-color](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -77,6 +78,7 @@
 | [2396-strictly-palindromic-number](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -191,6 +193,7 @@
 | [0844-backspace-string-compare](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/1920-build-array-from-permutation/) | Easy |
+| [3894-traffic-signal-color](https://github.com/vivekyadav2894/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
